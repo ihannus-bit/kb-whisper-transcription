@@ -7,7 +7,7 @@ Detta repository dokumenterar en lokal installation av **KB Whisper** (via `fast
 * **Python-miljo (Conda):** `secure_whisper_env` (Python 3.10.19)
 * **Hardvara:** NVIDIA GeForce RTX 5060 Laptop GPU
 * **Lokala CUDA/cuDNN-bibliotek (exkluderade via `.gitignore`):** cublas64_12.dll, cublasLt64_12.dll, nvblas64_12.dll
-* **Modell:** KBLab/kb-whisper-large-ct2 `device="cuda"`, `compute_type"float16"` 
+* **Modell:** KBLab/kb-whisper-large-ct2 `device="cuda"`, `compute_type="float16"` 
 
 ## Installation
 1. Skapa och aktivera Conda-miljon:
@@ -22,16 +22,16 @@ Detta repository dokumenterar en lokal installation av **KB Whisper** (via `fast
 3. *(Vid GPU-korning pa Windows)* Placera nodvandiga NVIDIA cuDNN/cuBLAS `.dll`-filer i skriptmappen eller i systemets `PATH`.
 
 ## Korning och dokumenterade kommandon
-1. Uppdatera sokvagarna (`[SOKVAG]`) i `scripts/ny_pipline.py` sa att de pekar pa dina lokala mappar for ljudfiler och utdata.
+1. Uppdatera sokvagarna (`[SOKVAG]`) i `scripts/ny_pipeline.py` sa att de pekar pa dina lokala mappar for ljudfiler och utdata.
 2. Kor transkriberingspipelinen:
    ```powershell
-   python scripts/ny_pipline.py
+   python scripts/ny_pipeline.py
    ```
 
 ### Utdrag ur korhistorik (anonymiserat)
 ```powershell
 conda activate secure_whisper_env
-python scripts/ny_pipline.py
+python scripts/ny_pipeline.py
 ```
 
 ## Mappstruktur i detta repository
@@ -41,5 +41,5 @@ python scripts/ny_pipline.py
 |-- .gitignore
 |-- requirements.txt
 +-- scripts/
-    +-- ny_pipline.py
+    +-- ny_pipeline.py
 ```
